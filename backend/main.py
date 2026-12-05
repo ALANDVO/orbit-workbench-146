@@ -1,6 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from typing import Dict
+from pathlib import Path
 
 app = FastAPI()
 
@@ -34,7 +35,8 @@ async def version() -> Dict[str, str]:
     """
     Returns the application version.
     """
-    with open("VERSION") as f:
+    version_path = Path(__file__).resolve().parent.parent / "VERSION"
+    with open(version_path) as f:
         ver = f.read().strip()
     return {"version": ver}
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.3.1 — work-in-progress checkpoint
+
+- Added `/` root endpoint returning API metadata (name, version, endpoint references)
+
 ## 1.3.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.

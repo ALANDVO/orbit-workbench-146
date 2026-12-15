@@ -8,6 +8,20 @@ app = FastAPI()
 class TextInput(BaseModel):
     text: str
 
+@app.get("/")
+async def root() -> Dict[str, str]:
+    """
+    Returns API metadata and available endpoints.
+    """
+    return {
+        "name": "orbit-workbench-146 API",
+        "version": "1.3.0",
+        "health": "/health",
+        "summarize": "/summarize (POST)",
+        "summarize_strict": "/summarize/strict (POST)",
+        "version": "/version",
+    }
+
 @app.get("/health")
 async def health() -> Dict[str, str]:
     return {"status": "ok"}

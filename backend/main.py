@@ -54,6 +54,13 @@ async def version() -> Dict[str, str]:
         ver = f.read().strip()
     return {"version": ver}
 
+@app.get("/status")
+async def status() -> Dict[str, str]:
+    """
+    Returns combined health and version status.
+    """
+    return {"status": "ok", "version": (Path(__file__).resolve().parent.parent / "VERSION").read_text().strip()}
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)

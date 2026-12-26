@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.4.1 — work-in-progress checkpoint
+
+- Added `/status` endpoint returning combined health and version status
+
 ## 1.4.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
@@ -18,8 +26,8 @@ Partial code published for continued development. Known issues: STATUS.md.
 
 ## 1.1.0 — work-in-progress checkpoint
 
-- Added `/health` endpoint for service health checks
-- Added `/summarize` and `/summarize/strict` endpoints (carried forward from 1.0.1)
+- Added `/summarize/strict` endpoint that validates text is non-empty and non-whitespace
+- Added 3 new tests: `test_summarize_strict_valid`, `test_summarize_strict_empty`, `test_summarize_strict_whitespace`
 
 ## 1.0.1 — in progress
 

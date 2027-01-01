@@ -10,12 +10,13 @@
         "Run checks, fix failures, and implement the next planned feature"
       ],
       "implementation": [
-        "backend/main.py: added /health and /version endpoints"
+        "backend/main.py: added /health, /version, and /status endpoints"
       ],
       "tests": [
         "tests/test_health.py: added test_health",
         "tests/test_backend.py: existing summarize tests",
-        "tests/test_version.py: added test_version"
+        "tests/test_version.py: added test_version",
+        "tests/test_status.py: added test_status"
       ]
     }
   ]
